@@ -69,6 +69,7 @@ fun MainScreen(
 @Composable
 fun GreetingPreview() {
     SharedFlowDemoTheme {
-        MainScreen(sharedFlow = MutableSharedFlow<Int>().asSharedFlow())
+        val previewFlow = remember { MutableSharedFlow<Int>() }
+        MainScreen(sharedFlow = previewFlow)
     }
 }
